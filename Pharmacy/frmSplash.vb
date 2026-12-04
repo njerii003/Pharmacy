@@ -103,7 +103,7 @@ Public Class frmSplash
             Debug.WriteLine(ex.Message)
 
             MessageBox.Show(
-                "Could not connect to the database. Make sure MySQL is running and your .env file is correct.",
+                "Could not connect to the database." & Environment.NewLine & ex.Message,
                 "Connection Error",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Error)

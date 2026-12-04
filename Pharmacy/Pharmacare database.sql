@@ -3,7 +3,7 @@ CREATE DATABASE pharmacy_db
   COLLATE utf8mb4_unicode_ci;
 
 CREATE USER 'app_user'@'localhost'
-  IDENTIFIED BY 'choose_a_strong_password';
+  IDENTIFIED BY 'PharmaCare2026';
 
 GRANT SELECT, INSERT, UPDATE, DELETE
   ON pharmacy_db.* TO 'app_user'@'localhost';
