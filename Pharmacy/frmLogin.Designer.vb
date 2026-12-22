@@ -47,7 +47,7 @@ Partial Class frmLogin
         ' 
         LblHeading.AutoSize = False
         LblHeading.Font = New Font("Segoe UI", 20.0!, FontStyle.Bold, GraphicsUnit.Point)
-        LblHeading.ForeColor = Color.FromArgb(15, 118, 110)
+        LblHeading.ForeColor = Color.FromArgb(76, 29, 149)
         LblHeading.Location = New Point(40, 25)
         LblHeading.Name = "LblHeading"
         LblHeading.Size = New Size(320, 36)
@@ -59,7 +59,7 @@ Partial Class frmLogin
         ' 
         lblInstruction.AutoSize = False
         lblInstruction.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
-        lblInstruction.ForeColor = Color.FromArgb(63, 111, 105)
+        lblInstruction.ForeColor = Color.FromArgb(109, 91, 166)
         lblInstruction.Location = New Point(40, 63)
         lblInstruction.Name = "lblInstruction"
         lblInstruction.Size = New Size(320, 20)
@@ -71,7 +71,7 @@ Partial Class frmLogin
         ' 
         lblRole.AutoSize = False
         lblRole.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
-        lblRole.ForeColor = Color.FromArgb(63, 111, 105)
+        lblRole.ForeColor = Color.FromArgb(109, 91, 166)
         lblRole.Location = New Point(40, 99)
         lblRole.Name = "lblRole"
         lblRole.Size = New Size(320, 18)
@@ -83,7 +83,7 @@ Partial Class frmLogin
         ' 
         lblUsername.AutoSize = False
         lblUsername.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
-        lblUsername.ForeColor = Color.FromArgb(63, 111, 105)
+        lblUsername.ForeColor = Color.FromArgb(109, 91, 166)
         lblUsername.Location = New Point(40, 171)
         lblUsername.Name = "lblUsername"
         lblUsername.Size = New Size(320, 18)
@@ -95,7 +95,7 @@ Partial Class frmLogin
         ' 
         lblPassword.AutoSize = False
         lblPassword.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
-        lblPassword.ForeColor = Color.FromArgb(63, 111, 105)
+        lblPassword.ForeColor = Color.FromArgb(109, 91, 166)
         lblPassword.Location = New Point(40, 243)
         lblPassword.Name = "lblPassword"
         lblPassword.Size = New Size(320, 18)
@@ -173,10 +173,10 @@ Partial Class frmLogin
         ' 
         ' btnLogin
         ' 
-        btnLogin.BackColor = Color.FromArgb(15, 118, 110)
+        btnLogin.BackColor = Color.FromArgb(109, 40, 217)
         btnLogin.Cursor = Cursors.Hand
         btnLogin.FlatAppearance.BorderSize = 0
-        btnLogin.FlatAppearance.MouseOverBackColor = Color.FromArgb(11, 95, 88)
+        btnLogin.FlatAppearance.MouseOverBackColor = Color.FromArgb(76, 29, 149)
         btnLogin.FlatStyle = FlatStyle.Flat
         btnLogin.Font = New Font("Segoe UI", 11.0!, FontStyle.Bold, GraphicsUnit.Point)
         btnLogin.ForeColor = Color.White
@@ -189,7 +189,7 @@ Partial Class frmLogin
         '
         ' pnlBrand
         '
-        pnlBrand.BackColor = Color.FromArgb(11, 79, 74)
+        pnlBrand.BackColor = Color.FromArgb(46, 16, 101)
         pnlBrand.Controls.Add(lblBrandTagline)
         pnlBrand.Controls.Add(lblBrandTitle)
         pnlBrand.Dock = DockStyle.Left
@@ -233,7 +233,7 @@ Partial Class frmLogin
         '
         lblBrandTagline.AutoSize = False
         lblBrandTagline.Font = New Font("Segoe UI", 11.0!, FontStyle.Regular, GraphicsUnit.Point)
-        lblBrandTagline.ForeColor = Color.FromArgb(183, 228, 220)
+        lblBrandTagline.ForeColor = Color.FromArgb(221, 214, 254)
         lblBrandTagline.Location = New Point(20, 284)
         lblBrandTagline.Name = "lblBrandTagline"
         lblBrandTagline.Size = New Size(320, 26)
@@ -248,7 +248,7 @@ Partial Class frmLogin
         AcceptButton = btnLogin
         AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
-        BackColor = Color.FromArgb(240, 253, 250)
+        BackColor = Color.FromArgb(245, 243, 255)
         ClientSize = New Size(900, 560)
         Controls.Add(Panel1)
         Controls.Add(Panel2)

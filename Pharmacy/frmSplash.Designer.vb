@@ -40,14 +40,14 @@ Partial Class frmSplash
         ' 
         ' pnlTopAccent
         ' 
-        pnlTopAccent.BackColor = ColorTranslator.FromHtml("#0F766E")
+        pnlTopAccent.BackColor = ColorTranslator.FromHtml("#4C1D95")
         pnlTopAccent.Dock = DockStyle.Top
         pnlTopAccent.Height = 14
         pnlTopAccent.Name = "pnlTopAccent"
         ' 
         ' pnlBottomAccent
         ' 
-        pnlBottomAccent.BackColor = ColorTranslator.FromHtml("#0F766E")
+        pnlBottomAccent.BackColor = ColorTranslator.FromHtml("#4C1D95")
         pnlBottomAccent.Dock = DockStyle.Bottom
         pnlBottomAccent.Height = 14
         pnlBottomAccent.Name = "pnlBottomAccent"
@@ -72,7 +72,7 @@ Partial Class frmSplash
         lblTitle.Anchor = AnchorStyles.None
         lblTitle.AutoSize = True
         lblTitle.Font = New Font("Segoe UI", 32.0F, FontStyle.Bold, GraphicsUnit.Point)
-        lblTitle.ForeColor = ColorTranslator.FromHtml("#0F766E")
+        lblTitle.ForeColor = ColorTranslator.FromHtml("#4C1D95")
         lblTitle.Margin = New Padding(0, 8, 0, 0)
         lblTitle.Name = "lblTitle"
         lblTitle.Text = "PharmaCare"
@@ -82,7 +82,7 @@ Partial Class frmSplash
         lblSubtitle.Anchor = AnchorStyles.None
         lblSubtitle.AutoSize = True
         lblSubtitle.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point)
-        lblSubtitle.ForeColor = ColorTranslator.FromHtml("#3F6F69")
+        lblSubtitle.ForeColor = ColorTranslator.FromHtml("#6D5BA6")
         lblSubtitle.Margin = New Padding(0, 2, 0, 8)
         lblSubtitle.Name = "lblSubtitle"
         lblSubtitle.Text = "Stock, Expiry, Sales, Receipts"
@@ -101,7 +101,7 @@ Partial Class frmSplash
         lblCheck.Anchor = AnchorStyles.None
         lblCheck.AutoSize = True
         lblCheck.Font = New Font("Segoe UI", 48.0F, FontStyle.Regular, GraphicsUnit.Point)
-        lblCheck.ForeColor = ColorTranslator.FromHtml("#047857")
+        lblCheck.ForeColor = ColorTranslator.FromHtml("#065F46")
         lblCheck.Margin = New Padding(0, 8, 0, 8)
         lblCheck.Name = "lblCheck"
         lblCheck.Text = ChrW(&H2713)
@@ -124,7 +124,7 @@ Partial Class frmSplash
         ' 
         lblStatus.AutoSize = True
         lblStatus.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point)
-        lblStatus.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblStatus.ForeColor = ColorTranslator.FromHtml("#1E1B4B")
         lblStatus.Margin = New Padding(0)
         lblStatus.Name = "lblStatus"
         lblStatus.Text = "Initializing System"
@@ -133,7 +133,7 @@ Partial Class frmSplash
         ' 
         lblDots.AutoSize = True
         lblDots.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point)
-        lblDots.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblDots.ForeColor = ColorTranslator.FromHtml("#1E1B4B")
         lblDots.Margin = New Padding(0)
         lblDots.Name = "lblDots"
         lblDots.Text = String.Empty
@@ -143,7 +143,7 @@ Partial Class frmSplash
         lblWelcome.Anchor = AnchorStyles.None
         lblWelcome.AutoSize = True
         lblWelcome.Font = New Font("Segoe UI", 14.0F, FontStyle.Regular, GraphicsUnit.Point)
-        lblWelcome.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblWelcome.ForeColor = ColorTranslator.FromHtml("#1E1B4B")
         lblWelcome.Margin = New Padding(0, 8, 0, 8)
         lblWelcome.Name = "lblWelcome"
         lblWelcome.Text = "Welcome to PharmaCare"
@@ -166,7 +166,7 @@ Partial Class frmSplash
         ' 
         AutoScaleDimensions = New SizeF(96.0F, 96.0F)
         AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = ColorTranslator.FromHtml("#F8F9FA")
+        BackColor = ColorTranslator.FromHtml("#F5F3FF")
         ClientSize = New Size(914, 480)
         Controls.Add(tlpMain)
         Controls.Add(pnlBottomAccent)

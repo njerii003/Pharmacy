@@ -31,12 +31,12 @@ Public Class frmSplash
         Using trackPen As New Pen(ColorTranslator.FromHtml("#E5E7EB"), 6)
             g.DrawEllipse(trackPen, rect)
         End Using
-        Using tealPen As New Pen(ColorTranslator.FromHtml("#0F766E"), 6)
+        Using tealPen As New Pen(ColorTranslator.FromHtml("#6D28D9"), 6)
             tealPen.StartCap = LineCap.Round
             tealPen.EndCap = LineCap.Round
             g.DrawArc(tealPen, rect, spinnerAngle, 100)
         End Using
-        Using mintPen As New Pen(ColorTranslator.FromHtml("#99F6E4"), 6)
+        Using mintPen As New Pen(ColorTranslator.FromHtml("#C4B5FD"), 6)
             mintPen.StartCap = LineCap.Round
             mintPen.EndCap = LineCap.Round
             g.DrawArc(mintPen, rect, spinnerAngle + 180, 45)

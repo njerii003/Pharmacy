@@ -57,12 +57,12 @@ Partial Class frmDashboard
         ' 
         ' btnNavDashboard
         ' 
-        btnNavDashboard.BackColor = Color.FromArgb(20, 184, 166)
+        btnNavDashboard.BackColor = Color.FromArgb(167, 139, 250)
         btnNavDashboard.Dock = DockStyle.Top
         btnNavDashboard.FlatAppearance.BorderSize = 0
         btnNavDashboard.FlatStyle = FlatStyle.Flat
         btnNavDashboard.Font = New Font("Segoe UI", 10.0F)
-        btnNavDashboard.ForeColor = Color.FromArgb(6, 48, 45)
+        btnNavDashboard.ForeColor = Color.FromArgb(30, 10, 60)
         btnNavDashboard.Location = New Point(0, 60)
         btnNavDashboard.Name = "btnNavDashboard"
         btnNavDashboard.Padding = New Padding(15, 0, 0, 0)
@@ -74,12 +74,12 @@ Partial Class frmDashboard
         ' 
         ' btnNavDrugs
         ' 
-        btnNavDrugs.BackColor = Color.FromArgb(11, 79, 74)
+        btnNavDrugs.BackColor = Color.FromArgb(46, 16, 101)
         btnNavDrugs.Dock = DockStyle.Top
         btnNavDrugs.FlatAppearance.BorderSize = 0
         btnNavDrugs.FlatStyle = FlatStyle.Flat
         btnNavDrugs.Font = New Font("Segoe UI", 10.0F)
-        btnNavDrugs.ForeColor = Color.FromArgb(183, 228, 220)
+        btnNavDrugs.ForeColor = Color.FromArgb(221, 214, 254)
         btnNavDrugs.Location = New Point(0, 100)
         btnNavDrugs.Name = "btnNavDrugs"
         btnNavDrugs.Padding = New Padding(15, 0, 0, 0)
@@ -91,12 +91,12 @@ Partial Class frmDashboard
         ' 
         ' btnNavStock
         ' 
-        btnNavStock.BackColor = Color.FromArgb(11, 79, 74)
+        btnNavStock.BackColor = Color.FromArgb(46, 16, 101)
         btnNavStock.Dock = DockStyle.Top
         btnNavStock.FlatAppearance.BorderSize = 0
         btnNavStock.FlatStyle = FlatStyle.Flat
         btnNavStock.Font = New Font("Segoe UI", 10.0F)
-        btnNavStock.ForeColor = Color.FromArgb(183, 228, 220)
+        btnNavStock.ForeColor = Color.FromArgb(221, 214, 254)
         btnNavStock.Location = New Point(0, 140)
         btnNavStock.Name = "btnNavStock"
         btnNavStock.Padding = New Padding(15, 0, 0, 0)
@@ -108,12 +108,12 @@ Partial Class frmDashboard
         ' 
         ' btnNavSales
         ' 
-        btnNavSales.BackColor = Color.FromArgb(11, 79, 74)
+        btnNavSales.BackColor = Color.FromArgb(46, 16, 101)
         btnNavSales.Dock = DockStyle.Top
         btnNavSales.FlatAppearance.BorderSize = 0
         btnNavSales.FlatStyle = FlatStyle.Flat
         btnNavSales.Font = New Font("Segoe UI", 10.0F)
-        btnNavSales.ForeColor = Color.FromArgb(183, 228, 220)
+        btnNavSales.ForeColor = Color.FromArgb(221, 214, 254)
         btnNavSales.Location = New Point(0, 180)
         btnNavSales.Name = "btnNavSales"
         btnNavSales.Padding = New Padding(15, 0, 0, 0)
@@ -125,12 +125,12 @@ Partial Class frmDashboard
         ' 
         ' btnNavReports
         ' 
-        btnNavReports.BackColor = Color.FromArgb(11, 79, 74)
+        btnNavReports.BackColor = Color.FromArgb(46, 16, 101)
         btnNavReports.Dock = DockStyle.Top
         btnNavReports.FlatAppearance.BorderSize = 0
         btnNavReports.FlatStyle = FlatStyle.Flat
         btnNavReports.Font = New Font("Segoe UI", 10.0F)
-        btnNavReports.ForeColor = Color.FromArgb(183, 228, 220)
+        btnNavReports.ForeColor = Color.FromArgb(221, 214, 254)
         btnNavReports.Location = New Point(0, 220)
         btnNavReports.Name = "btnNavReports"
         btnNavReports.Padding = New Padding(15, 0, 0, 0)
@@ -142,12 +142,12 @@ Partial Class frmDashboard
         ' 
         ' btnNavStaff
         ' 
-        btnNavStaff.BackColor = Color.FromArgb(11, 79, 74)
+        btnNavStaff.BackColor = Color.FromArgb(46, 16, 101)
         btnNavStaff.Dock = DockStyle.Top
         btnNavStaff.FlatAppearance.BorderSize = 0
         btnNavStaff.FlatStyle = FlatStyle.Flat
         btnNavStaff.Font = New Font("Segoe UI", 10.0F)
-        btnNavStaff.ForeColor = Color.FromArgb(183, 228, 220)
+        btnNavStaff.ForeColor = Color.FromArgb(221, 214, 254)
         btnNavStaff.Location = New Point(0, 260)
         btnNavStaff.Name = "btnNavStaff"
         btnNavStaff.Padding = New Padding(15, 0, 0, 0)
@@ -161,7 +161,7 @@ Partial Class frmDashboard
         ' 
         lblGreeting.AutoSize = True
         lblGreeting.Font = New Font("Segoe UI", 16.0F, FontStyle.Bold)
-        lblGreeting.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblGreeting.ForeColor = ColorTranslator.FromHtml("#1E1B4B")
         lblGreeting.Location = New Point(24, 20)
         lblGreeting.Name = "lblGreeting"
         lblGreeting.Text = "Welcome, System Admin"
@@ -252,7 +252,7 @@ Partial Class frmDashboard
         ' 
         ' pnlCardReceipts
         ' 
-        pnlCardReceipts.BackColor = ColorTranslator.FromHtml("#E0E7FF")
+        pnlCardReceipts.BackColor = ColorTranslator.FromHtml("#EDE9FE")
         pnlCardReceipts.BorderStyle = BorderStyle.None
         pnlCardReceipts.Controls.Add(lblReceiptsTitle)
         pnlCardReceipts.Controls.Add(lblReceipts)
@@ -264,7 +264,7 @@ Partial Class frmDashboard
         ' 
         lblReceiptsTitle.AutoSize = True
         lblReceiptsTitle.Font = New Font("Segoe UI", 9.5F)
-        lblReceiptsTitle.ForeColor = ColorTranslator.FromHtml("#3730A3")
+        lblReceiptsTitle.ForeColor = ColorTranslator.FromHtml("#5B21B6")
         lblReceiptsTitle.Location = New Point(12, 12)
         lblReceiptsTitle.Name = "lblReceiptsTitle"
         lblReceiptsTitle.Text = "Receipts"
@@ -273,14 +273,14 @@ Partial Class frmDashboard
         ' 
         lblReceipts.AutoSize = True
         lblReceipts.Font = New Font("Segoe UI", 20.0F, FontStyle.Bold)
-        lblReceipts.ForeColor = ColorTranslator.FromHtml("#3730A3")
+        lblReceipts.ForeColor = ColorTranslator.FromHtml("#5B21B6")
         lblReceipts.Location = New Point(12, 38)
         lblReceipts.Name = "lblReceipts"
         lblReceipts.Text = "0"
         ' 
         ' btnNewSale
         ' 
-        btnNewSale.BackColor = ColorTranslator.FromHtml("#047857")
+        btnNewSale.BackColor = ColorTranslator.FromHtml("#0F766E")
         btnNewSale.FlatAppearance.BorderSize = 0
         btnNewSale.FlatStyle = FlatStyle.Flat
         btnNewSale.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
@@ -293,7 +293,7 @@ Partial Class frmDashboard
         ' 
         ' btnAddDrug
         ' 
-        btnAddDrug.BackColor = ColorTranslator.FromHtml("#2563EB")
+        btnAddDrug.BackColor = ColorTranslator.FromHtml("#0F766E")
         btnAddDrug.FlatAppearance.BorderSize = 0
         btnAddDrug.FlatStyle = FlatStyle.Flat
         btnAddDrug.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
@@ -306,7 +306,7 @@ Partial Class frmDashboard
         ' 
         ' btnAddBatch
         ' 
-        btnAddBatch.BackColor = ColorTranslator.FromHtml("#C24100")
+        btnAddBatch.BackColor = ColorTranslator.FromHtml("#C2410C")
         btnAddBatch.FlatAppearance.BorderSize = 0
         btnAddBatch.FlatStyle = FlatStyle.Flat
         btnAddBatch.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
@@ -319,7 +319,7 @@ Partial Class frmDashboard
         ' 
         ' btnReportsTile
         ' 
-        btnReportsTile.BackColor = ColorTranslator.FromHtml("#7C3AED")
+        btnReportsTile.BackColor = ColorTranslator.FromHtml("#DB2777")
         btnReportsTile.FlatAppearance.BorderSize = 0
         btnReportsTile.FlatStyle = FlatStyle.Flat
         btnReportsTile.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
@@ -334,7 +334,7 @@ Partial Class frmDashboard
         ' 
         lblExpiringHeader.AutoSize = True
         lblExpiringHeader.Font = New Font("Segoe UI", 11.0F, FontStyle.Bold)
-        lblExpiringHeader.ForeColor = ColorTranslator.FromHtml("#0F766E")
+        lblExpiringHeader.ForeColor = ColorTranslator.FromHtml("#4C1D95")
         lblExpiringHeader.Location = New Point(24, 252)
         lblExpiringHeader.Name = "lblExpiringHeader"
         lblExpiringHeader.Text = "Expiring Soon (Next 30 Days)"
@@ -345,9 +345,11 @@ Partial Class frmDashboard
         dgvExpiring.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         dgvExpiring.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         dgvExpiring.BackgroundColor = Color.White
-        dgvExpiring.ColumnHeadersDefaultCellStyle.BackColor = ColorTranslator.FromHtml("#0F766E")
+        dgvExpiring.ColumnHeadersDefaultCellStyle.BackColor = ColorTranslator.FromHtml("#4C1D95")
         dgvExpiring.ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
         dgvExpiring.ColumnHeadersDefaultCellStyle.ForeColor = Color.White
+        dgvExpiring.DefaultCellStyle.SelectionBackColor = ColorTranslator.FromHtml("#A78BFA")
+        dgvExpiring.DefaultCellStyle.SelectionForeColor = ColorTranslator.FromHtml("#1E0A3C")
         dgvExpiring.EnableHeadersVisualStyles = False
         dgvExpiring.Location = New Point(24, 280)
         dgvExpiring.Name = "dgvExpiring"
@@ -357,7 +359,7 @@ Partial Class frmDashboard
         ' 
         ' pnlMain
         ' 
-        pnlMain.BackColor = ColorTranslator.FromHtml("#F0FDFA")
+        pnlMain.BackColor = ColorTranslator.FromHtml("#F5F3FF")
         pnlMain.Controls.Add(lblGreeting)
         pnlMain.Controls.Add(pnlCardLow)
         pnlMain.Controls.Add(pnlCardExpiring)
@@ -390,7 +392,7 @@ Partial Class frmDashboard
         ' 
         ' pnlMenu
         ' 
-        pnlMenu.BackColor = Color.FromArgb(11, 79, 74)
+        pnlMenu.BackColor = Color.FromArgb(46, 16, 101)
         pnlMenu.Controls.Add(btnNavStaff)
         pnlMenu.Controls.Add(btnNavReports)
         pnlMenu.Controls.Add(btnNavSales)
@@ -422,7 +424,7 @@ Partial Class frmDashboard
         ' 
         AutoScaleDimensions = New SizeF(11.0F, 28.0F)
         AutoScaleMode = AutoScaleMode.Font
-        BackColor = Color.FromArgb(240, 253, 250)
+        BackColor = Color.FromArgb(245, 243, 255)
         ClientSize = New Size(1076, 609)
         Controls.Add(pnlMain)
         Controls.Add(pnlMenu)
