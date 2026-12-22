@@ -1,8 +1,5 @@
 ﻿Imports System.Drawing.Drawing2D
 Imports System.Threading.Tasks
-Imports dotenv.net
-Imports MySql.Data.MySqlClient
-Imports Org.BouncyCastle.Asn1.Cmp
 
 Public Class frmSplash
 
@@ -31,7 +28,7 @@ Public Class frmSplash
         g.SmoothingMode = SmoothingMode.AntiAlias
         Dim rect As New Rectangle(10, 10, picSpinner.Width - 20, picSpinner.Height - 20)
 
-        Using trackPen As New Pen(Color.FromArgb(40, 0, 0, 0), 6)
+        Using trackPen As New Pen(ColorTranslator.FromHtml("#E5E7EB"), 6)
             g.DrawEllipse(trackPen, rect)
         End Using
         Using tealPen As New Pen(ColorTranslator.FromHtml("#0F766E"), 6)
@@ -49,6 +46,7 @@ Public Class frmSplash
     Private Async Function TestDatabaseConnectionAsync() As Task
         Dim sw As New Diagnostics.Stopwatch()
         sw.Start()
+        Dim connectionError As Exception = Nothing
 
         Try
             lblStatus.Text = "Initializing System"
@@ -59,57 +57,53 @@ Public Class frmSplash
             lblStatus.Text = "Connecting to Database"
             Await Task.Delay(400)
 
-            Global.dotenv.net.DotEnv.Load()
-
             Dim dbHost As String = Environment.GetEnvironmentVariable("DB_HOST")
             Dim dbUser As String = Environment.GetEnvironmentVariable("DB_USER")
             Dim dbPass As String = Environment.GetEnvironmentVariable("DB_PASS")
             Dim dbName As String = Environment.GetEnvironmentVariable("DB_NAME")
             Dim dbPort As String = Environment.GetEnvironmentVariable("DB_PORT")
-
-            If String.IsNullOrEmpty(dbHost) OrElse String.IsNullOrEmpty(dbUser) Then
-                Throw New Exception("Database settings are missing. Check your .env file.")
-            End If
-
             Dim connectionString As String =
                 $"Server={dbHost};Port={dbPort};Database={dbName};Uid={dbUser};Pwd={dbPass};AllowPublicKeyRetrieval=True;SslMode=Disabled;"
 
-            Using connection As New MySqlConnection(connectionString)
+            Using connection As MySql.Data.MySqlClient.MySqlConnection = Db.GetConnection()
                 Await connection.OpenAsync()
             End Using
-
-            Dim remaining As Integer = 2500 - CInt(sw.ElapsedMilliseconds)
-            If remaining > 0 Then Await Task.Delay(remaining)
-
-            tmrAnimation.Stop()
-            lblDots.Visible = False
-            lblStatus.Visible = False
-            picSpinner.Visible = False
-            lblCheck.Visible = True
-            lblWelcome.Visible = True
-
-            Await Task.Delay(1500)
-
-            Me.Hide()
-            Dim loginForm As New frmLogin()
-            AddHandler loginForm.FormClosed, Sub(s, args) Me.Close()
-            loginForm.Show()
-
         Catch ex As Exception
+            connectionError = ex
+        End Try
+
+        Dim remaining As Integer = 2500 - CInt(sw.ElapsedMilliseconds)
+        If remaining > 0 Then Await Task.Delay(remaining)
+
+        If connectionError IsNot Nothing Then
             tmrAnimation.Stop()
             picSpinner.Visible = False
             lblDots.Visible = False
             lblStatus.Text = "Connection Failed"
-            Debug.WriteLine(ex.Message)
+            System.Diagnostics.Debug.WriteLine(connectionError.Message)
 
             MessageBox.Show(
-                "Could not connect to the database." & Environment.NewLine & ex.Message,
+                "Could not connect to the database. Make sure MySQL is running and your .env file is correct.",
                 "Connection Error",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Error)
 
             Application.Exit()
-        End Try
+            Return
+        End If
+
+        tmrAnimation.Stop()
+        flpStatus.Visible = False
+        picSpinner.Visible = False
+        lblCheck.Visible = True
+        lblWelcome.Visible = True
+
+        Await Task.Delay(1500)
+
+        Me.Hide()
+        Dim loginForm As New frmLogin()
+        AddHandler loginForm.FormClosed, Sub(s, args) Me.Close()
+        loginForm.Show()
     End Function
 
     Private Sub frmSplash_KeyDown(sender As Object, e As KeyEventArgs) Handles Me.KeyDown

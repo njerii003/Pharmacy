@@ -23,234 +23,175 @@ Partial Class frmSplash
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         components = New ComponentModel.Container()
-        ContextMenuStrip1 = New ContextMenuStrip(components)
-        Label1 = New Label()
-        Panel1 = New Panel()
-        Panel2 = New Panel()
-        Label2 = New Label()
-        Label3 = New Label()
-        Label4 = New Label()
-        Label5 = New Label()
-        lblStatus = New Label()
+        pnlTopAccent = New Panel()
+        pnlBottomAccent = New Panel()
+        tlpMain = New TableLayoutPanel()
+        lblTitle = New Label()
+        lblSubtitle = New Label()
+        picSpinner = New PictureBox()
         lblCheck = New Label()
-        PicSpinner = New PictureBox()
-        tmrAnimation = New Timer(components)
+        flpStatus = New FlowLayoutPanel()
+        lblStatus = New Label()
         lblDots = New Label()
         lblWelcome = New Label()
-        CType(PicSpinner, ComponentModel.ISupportInitialize).BeginInit()
+        tmrAnimation = New Timer(components)
+        CType(picSpinner, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
-        ' ContextMenuStrip1
+        ' pnlTopAccent
         ' 
-        ContextMenuStrip1.ImageScalingSize = New Size(24, 24)
-        ContextMenuStrip1.Name = "ContextMenuStrip1"
-        ContextMenuStrip1.Size = New Size(61, 4)
+        pnlTopAccent.BackColor = ColorTranslator.FromHtml("#0F766E")
+        pnlTopAccent.Dock = DockStyle.Top
+        pnlTopAccent.Height = 14
+        pnlTopAccent.Name = "pnlTopAccent"
         ' 
-        ' Label1
+        ' pnlBottomAccent
         ' 
-        Label1.AutoSize = True
-        Label1.Font = New Font("Sylfaen", 36.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.ForeColor = Color.ForestGreen
-        Label1.Location = New Point(266, 43)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(424, 93)
-        Label1.TabIndex = 1
-        Label1.Text = "PharmaCare"
+        pnlBottomAccent.BackColor = ColorTranslator.FromHtml("#0F766E")
+        pnlBottomAccent.Dock = DockStyle.Bottom
+        pnlBottomAccent.Height = 14
+        pnlBottomAccent.Name = "pnlBottomAccent"
         ' 
-        ' Panel1
+        ' tlpMain
         ' 
-        Panel1.BackColor = Color.DarkMagenta
-        Panel1.Location = New Point(12, 2)
-        Panel1.Name = "Panel1"
-        Panel1.Size = New Size(1072, 38)
-        Panel1.TabIndex = 2
+        tlpMain.BackColor = Color.Transparent
+        tlpMain.ColumnCount = 1
+        tlpMain.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100.0F))
+        tlpMain.Dock = DockStyle.Fill
+        tlpMain.Name = "tlpMain"
+        tlpMain.RowCount = 6
+        tlpMain.RowStyles.Add(New RowStyle(SizeType.Percent, 20.0F))
+        tlpMain.RowStyles.Add(New RowStyle(SizeType.AutoSize))
+        tlpMain.RowStyles.Add(New RowStyle(SizeType.AutoSize))
+        tlpMain.RowStyles.Add(New RowStyle(SizeType.AutoSize))
+        tlpMain.RowStyles.Add(New RowStyle(SizeType.AutoSize))
+        tlpMain.RowStyles.Add(New RowStyle(SizeType.Percent, 20.0F))
         ' 
-        ' Panel2
+        ' lblTitle
         ' 
-        Panel2.BackColor = Color.DarkMagenta
-        Panel2.Location = New Point(30, 499)
-        Panel2.Name = "Panel2"
-        Panel2.Size = New Size(1054, 37)
-        Panel2.TabIndex = 3
+        lblTitle.Anchor = AnchorStyles.None
+        lblTitle.AutoSize = True
+        lblTitle.Font = New Font("Segoe UI", 32.0F, FontStyle.Bold, GraphicsUnit.Point)
+        lblTitle.ForeColor = ColorTranslator.FromHtml("#0F766E")
+        lblTitle.Margin = New Padding(0, 8, 0, 0)
+        lblTitle.Name = "lblTitle"
+        lblTitle.Text = "PharmaCare"
         ' 
-        ' Label2
+        ' lblSubtitle
         ' 
-        Label2.AutoSize = True
-        Label2.ForeColor = Color.ForestGreen
-        Label2.Location = New Point(290, 142)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(59, 25)
-        Label2.TabIndex = 4
-        Label2.Text = "Stock,"
+        lblSubtitle.Anchor = AnchorStyles.None
+        lblSubtitle.AutoSize = True
+        lblSubtitle.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point)
+        lblSubtitle.ForeColor = ColorTranslator.FromHtml("#3F6F69")
+        lblSubtitle.Margin = New Padding(0, 2, 0, 8)
+        lblSubtitle.Name = "lblSubtitle"
+        lblSubtitle.Text = "Stock, Expiry, Sales, Receipts"
         ' 
-        ' Label3
+        ' picSpinner
         ' 
-        Label3.AutoSize = True
-        Label3.ForeColor = Color.ForestGreen
-        Label3.Location = New Point(360, 142)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(63, 25)
-        Label3.TabIndex = 5
-        Label3.Text = "Expiry,"
+        picSpinner.Anchor = AnchorStyles.None
+        picSpinner.BackColor = Color.Transparent
+        picSpinner.Margin = New Padding(0, 8, 0, 8)
+        picSpinner.Name = "picSpinner"
+        picSpinner.Size = New Size(80, 80)
+        picSpinner.TabStop = False
         ' 
-        ' Label4
+        ' lblCheck
         ' 
-        Label4.AutoSize = True
-        Label4.ForeColor = Color.ForestGreen
-        Label4.Location = New Point(440, 142)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(56, 25)
-        Label4.TabIndex = 6
-        Label4.Text = "Sales,"
+        lblCheck.Anchor = AnchorStyles.None
+        lblCheck.AutoSize = True
+        lblCheck.Font = New Font("Segoe UI", 48.0F, FontStyle.Regular, GraphicsUnit.Point)
+        lblCheck.ForeColor = ColorTranslator.FromHtml("#047857")
+        lblCheck.Margin = New Padding(0, 8, 0, 8)
+        lblCheck.Name = "lblCheck"
+        lblCheck.Text = ChrW(&H2713)
+        lblCheck.Visible = False
         ' 
-        ' Label5
+        ' flpStatus
         ' 
-        Label5.AutoSize = True
-        Label5.ForeColor = Color.ForestGreen
-        Label5.Location = New Point(524, 142)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(77, 25)
-        Label5.TabIndex = 7
-        Label5.Text = "Receipts"
+        flpStatus.Anchor = AnchorStyles.None
+        flpStatus.AutoSize = True
+        flpStatus.AutoSizeMode = AutoSizeMode.GrowAndShrink
+        flpStatus.BackColor = Color.Transparent
+        flpStatus.FlowDirection = FlowDirection.LeftToRight
+        flpStatus.Margin = New Padding(0, 8, 0, 8)
+        flpStatus.Name = "flpStatus"
+        flpStatus.WrapContents = False
+        flpStatus.Controls.Add(lblStatus)
+        flpStatus.Controls.Add(lblDots)
         ' 
         ' lblStatus
         ' 
         lblStatus.AutoSize = True
-        lblStatus.ForeColor = Color.ForestGreen
-        lblStatus.Location = New Point(388, 375)
+        lblStatus.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point)
+        lblStatus.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblStatus.Margin = New Padding(0)
         lblStatus.Name = "lblStatus"
-        lblStatus.Size = New Size(158, 25)
-        lblStatus.TabIndex = 8
-        lblStatus.Text = "Initializing System "
+        lblStatus.Text = "Initializing System"
         ' 
-        ' lblCheck
+        ' lblDots
         ' 
-        lblCheck.AutoSize = True
-        lblCheck.ForeColor = Color.ForestGreen
-        lblCheck.Location = New Point(321, 427)
-        lblCheck.Name = "lblCheck"
-        lblCheck.Size = New Size(344, 25)
-        lblCheck.TabIndex = 10
-        lblCheck.Text = "(hidden until connected:tick and welcome)"
+        lblDots.AutoSize = True
+        lblDots.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point)
+        lblDots.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblDots.Margin = New Padding(0)
+        lblDots.Name = "lblDots"
+        lblDots.Text = String.Empty
         ' 
-        ' PicSpinner
+        ' lblWelcome
         ' 
-        PicSpinner.Location = New Point(404, 235)
-        PicSpinner.Name = "PicSpinner"
-        PicSpinner.Size = New Size(80, 80)
-        PicSpinner.TabIndex = 11
-        PicSpinner.TabStop = False
+        lblWelcome.Anchor = AnchorStyles.None
+        lblWelcome.AutoSize = True
+        lblWelcome.Font = New Font("Segoe UI", 14.0F, FontStyle.Regular, GraphicsUnit.Point)
+        lblWelcome.ForeColor = ColorTranslator.FromHtml("#134E4A")
+        lblWelcome.Margin = New Padding(0, 8, 0, 8)
+        lblWelcome.Name = "lblWelcome"
+        lblWelcome.Text = "Welcome to PharmaCare"
+        lblWelcome.Visible = False
         ' 
         ' tmrAnimation
         ' 
         tmrAnimation.Interval = 60
         ' 
-        ' lblDots
+        ' tlpMain controls
         ' 
-        lblDots.AutoSize = True
-        lblDots.Location = New Point(576, 375)
-        lblDots.Name = "lblDots"
-        lblDots.Size = New Size(0, 25)
-        lblDots.TabIndex = 12
-        ' 
-        ' lblWelcome
-        ' 
-        lblWelcome.AutoSize = True
-        lblWelcome.ForeColor = Color.ForestGreen
-        lblWelcome.Location = New Point(379, 471)
-        lblWelcome.Name = "lblWelcome"
-        lblWelcome.Size = New Size(209, 25)
-        lblWelcome.TabIndex = 13
-        lblWelcome.Text = "Welcome to Pharmacare "
-        lblWelcome.Visible = False
+        tlpMain.Controls.Add(lblTitle, 0, 1)
+        tlpMain.Controls.Add(lblSubtitle, 0, 2)
+        tlpMain.Controls.Add(picSpinner, 0, 3)
+        tlpMain.Controls.Add(lblCheck, 0, 3)
+        tlpMain.Controls.Add(flpStatus, 0, 4)
+        tlpMain.Controls.Add(lblWelcome, 0, 4)
         ' 
         ' frmSplash
         ' 
-        AutoScaleDimensions = New SizeF(10.0F, 25.0F)
+        AutoScaleDimensions = New SizeF(96.0F, 96.0F)
         AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = Color.Lavender
-        ClientSize = New Size(1096, 548)
+        BackColor = ColorTranslator.FromHtml("#F8F9FA")
+        ClientSize = New Size(914, 480)
+        Controls.Add(tlpMain)
+        Controls.Add(pnlBottomAccent)
+        Controls.Add(pnlTopAccent)
+        DoubleBuffered = True
         FormBorderStyle = FormBorderStyle.None
-        Controls.Add(lblWelcome)
-        Controls.Add(lblDots)
-        Controls.Add(PicSpinner)
-        Controls.Add(lblCheck)
-        Controls.Add(lblStatus)
-        Controls.Add(Label5)
-        Controls.Add(Label4)
-        Controls.Add(Label3)
-        Controls.Add(Label1)
-        Controls.Add(Label2)
-        Controls.Add(Panel2)
-        Controls.Add(Panel1)
         Name = "frmSplash"
-        Text = "frmSplash"
-
-        Panel1.Left = (ClientSize.Width - Panel1.Width) \ 2
-        Panel2.Left = (ClientSize.Width - Panel2.Width) \ 2
-
-        Dim layoutGap As Integer = 20
-        Dim subtitleGap As Integer = 12
-        Dim subtitleWidth As Integer = Label2.Width + Label3.Width + Label4.Width + Label5.Width + (subtitleGap * 3)
-        Dim groupHeight As Integer = Label1.Height + Label2.Height + PicSpinner.Height + lblStatus.Height + lblDots.Height + (layoutGap * 4)
-        Dim groupTop As Integer = Panel1.Bottom + ((Panel2.Top - Panel1.Bottom - groupHeight) \ 2)
-        Dim subtitleLeft As Integer = (ClientSize.Width - subtitleWidth) \ 2
-
-        Label1.AutoSize = False
-        Label1.Size = New Size(ClientSize.Width, Label1.Height)
-        Label1.Location = New Point(0, groupTop)
-        Label1.TextAlign = ContentAlignment.MiddleCenter
-        groupTop += Label1.Height + layoutGap
-
-        Label2.Location = New Point(subtitleLeft, groupTop)
-        Label3.Location = New Point(Label2.Right + subtitleGap, groupTop)
-        Label4.Location = New Point(Label3.Right + subtitleGap, groupTop)
-        Label5.Location = New Point(Label4.Right + subtitleGap, groupTop)
-        groupTop += Label2.Height + layoutGap
-
-        PicSpinner.Size = New Size(80, 80)
-        PicSpinner.Location = New Point((ClientSize.Width - 80) \ 2, groupTop)
-        groupTop += PicSpinner.Height + layoutGap
-
-        lblStatus.AutoSize = False
-        lblStatus.Size = New Size(ClientSize.Width, lblStatus.Height)
-        lblStatus.Location = New Point(0, groupTop)
-        lblStatus.TextAlign = ContentAlignment.MiddleCenter
-        groupTop += lblStatus.Height + layoutGap
-
-        lblDots.AutoSize = False
-        lblDots.Size = New Size(60, lblDots.Height)
-        lblDots.Location = New Point((ClientSize.Width - 60) \ 2, groupTop)
-        lblDots.TextAlign = ContentAlignment.MiddleCenter
-
-        lblCheck.AutoSize = False
-        lblCheck.Size = New Size(ClientSize.Width, lblCheck.Height)
-        lblCheck.Location = New Point(0, PicSpinner.Top)
-        lblCheck.TextAlign = ContentAlignment.MiddleCenter
-
-        lblWelcome.AutoSize = False
-        lblWelcome.Size = New Size(ClientSize.Width, lblWelcome.Height)
-        lblWelcome.Location = New Point(0, lblStatus.Top)
-        lblWelcome.TextAlign = ContentAlignment.MiddleCenter
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "PharmaCare"
 
         CType(PicSpinner, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
 
-    Friend WithEvents ContextMenuStrip1 As ContextMenuStrip
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Panel1 As Panel
-    Friend WithEvents Panel2 As Panel
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label6 As Label
+    Friend WithEvents pnlTopAccent As Panel
+    Friend WithEvents pnlBottomAccent As Panel
+    Friend WithEvents tlpMain As TableLayoutPanel
+    Friend WithEvents lblTitle As Label
+    Friend WithEvents lblSubtitle As Label
+    Friend WithEvents picSpinner As PictureBox
     Friend WithEvents lblStatus As Label
-    Friend WithEvents lblCheck As Label
-    Friend WithEvents PicSpinner As PictureBox
-    Friend WithEvents tmrAnimation As Timer
     Friend WithEvents lblDots As Label
+    Friend WithEvents lblCheck As Label
     Friend WithEvents lblWelcome As Label
+    Friend WithEvents flpStatus As FlowLayoutPanel
+    Friend WithEvents tmrAnimation As Timer
 End Class
