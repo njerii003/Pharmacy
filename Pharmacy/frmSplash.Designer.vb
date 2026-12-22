@@ -167,9 +167,10 @@ Partial Class frmSplash
         ' frmSplash
         ' 
         AutoScaleDimensions = New SizeF(10.0F, 25.0F)
-        AutoScaleMode = AutoScaleMode.Font
+        AutoScaleMode = AutoScaleMode.Dpi
         BackColor = Color.Lavender
         ClientSize = New Size(1096, 548)
+        FormBorderStyle = FormBorderStyle.None
         Controls.Add(lblWelcome)
         Controls.Add(lblDots)
         Controls.Add(PicSpinner)
@@ -184,6 +185,54 @@ Partial Class frmSplash
         Controls.Add(Panel1)
         Name = "frmSplash"
         Text = "frmSplash"
+
+        Panel1.Left = (ClientSize.Width - Panel1.Width) \ 2
+        Panel2.Left = (ClientSize.Width - Panel2.Width) \ 2
+
+        Dim layoutGap As Integer = 20
+        Dim subtitleGap As Integer = 12
+        Dim subtitleWidth As Integer = Label2.Width + Label3.Width + Label4.Width + Label5.Width + (subtitleGap * 3)
+        Dim groupHeight As Integer = Label1.Height + Label2.Height + PicSpinner.Height + lblStatus.Height + lblDots.Height + (layoutGap * 4)
+        Dim groupTop As Integer = Panel1.Bottom + ((Panel2.Top - Panel1.Bottom - groupHeight) \ 2)
+        Dim subtitleLeft As Integer = (ClientSize.Width - subtitleWidth) \ 2
+
+        Label1.AutoSize = False
+        Label1.Size = New Size(ClientSize.Width, Label1.Height)
+        Label1.Location = New Point(0, groupTop)
+        Label1.TextAlign = ContentAlignment.MiddleCenter
+        groupTop += Label1.Height + layoutGap
+
+        Label2.Location = New Point(subtitleLeft, groupTop)
+        Label3.Location = New Point(Label2.Right + subtitleGap, groupTop)
+        Label4.Location = New Point(Label3.Right + subtitleGap, groupTop)
+        Label5.Location = New Point(Label4.Right + subtitleGap, groupTop)
+        groupTop += Label2.Height + layoutGap
+
+        PicSpinner.Size = New Size(80, 80)
+        PicSpinner.Location = New Point((ClientSize.Width - 80) \ 2, groupTop)
+        groupTop += PicSpinner.Height + layoutGap
+
+        lblStatus.AutoSize = False
+        lblStatus.Size = New Size(ClientSize.Width, lblStatus.Height)
+        lblStatus.Location = New Point(0, groupTop)
+        lblStatus.TextAlign = ContentAlignment.MiddleCenter
+        groupTop += lblStatus.Height + layoutGap
+
+        lblDots.AutoSize = False
+        lblDots.Size = New Size(60, lblDots.Height)
+        lblDots.Location = New Point((ClientSize.Width - 60) \ 2, groupTop)
+        lblDots.TextAlign = ContentAlignment.MiddleCenter
+
+        lblCheck.AutoSize = False
+        lblCheck.Size = New Size(ClientSize.Width, lblCheck.Height)
+        lblCheck.Location = New Point(0, PicSpinner.Top)
+        lblCheck.TextAlign = ContentAlignment.MiddleCenter
+
+        lblWelcome.AutoSize = False
+        lblWelcome.Size = New Size(ClientSize.Width, lblWelcome.Height)
+        lblWelcome.Location = New Point(0, lblStatus.Top)
+        lblWelcome.TextAlign = ContentAlignment.MiddleCenter
+
         CType(PicSpinner, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

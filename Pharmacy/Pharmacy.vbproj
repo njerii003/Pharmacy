@@ -7,7 +7,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <MyType>WindowsForms</MyType>
   </PropertyGroup>
-
+  
   <ItemGroup>
     <Import Include="System.Data" />
     <Import Include="System.Drawing" />

@@ -35,140 +35,232 @@ Partial Class frmLogin
         txtPassword = New TextBox()
         chkShowPassword = New CheckBox()
         btnLogin = New Button()
+        pnlBrand = New Panel()
+        pnlCard = New Panel()
+        lblBrandTitle = New Label()
+        lblBrandTagline = New Label()
+        pnlBrand.SuspendLayout()
+        pnlCard.SuspendLayout()
         SuspendLayout()
         ' 
         ' LblHeading
         ' 
-        LblHeading.AutoSize = True
-        LblHeading.Location = New Point(428, 52)
+        LblHeading.AutoSize = False
+        LblHeading.Font = New Font("Segoe UI", 20.0!, FontStyle.Bold, GraphicsUnit.Point)
+        LblHeading.ForeColor = Color.FromArgb(15, 118, 110)
+        LblHeading.Location = New Point(40, 25)
         LblHeading.Name = "LblHeading"
-        LblHeading.Size = New Size(107, 25)
-        LblHeading.TabIndex = 0
-        LblHeading.Text = "PharmaCare"
+        LblHeading.Size = New Size(320, 36)
+        LblHeading.TabIndex = 9
+        LblHeading.Text = "Welcome back"
+        LblHeading.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblInstruction
         ' 
-        lblInstruction.AutoSize = True
-        lblInstruction.Location = New Point(428, 102)
+        lblInstruction.AutoSize = False
+        lblInstruction.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
+        lblInstruction.ForeColor = Color.FromArgb(63, 111, 105)
+        lblInstruction.Location = New Point(40, 63)
         lblInstruction.Name = "lblInstruction"
-        lblInstruction.Size = New Size(161, 25)
-        lblInstruction.TabIndex = 1
+        lblInstruction.Size = New Size(320, 20)
+        lblInstruction.TabIndex = 10
         lblInstruction.Text = "Sign in to continue"
+        lblInstruction.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRole
         ' 
-        lblRole.AutoSize = True
-        lblRole.Location = New Point(82, 204)
+        lblRole.AutoSize = False
+        lblRole.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
+        lblRole.ForeColor = Color.FromArgb(63, 111, 105)
+        lblRole.Location = New Point(40, 99)
         lblRole.Name = "lblRole"
-        lblRole.Size = New Size(46, 25)
-        lblRole.TabIndex = 2
+        lblRole.Size = New Size(320, 18)
+        lblRole.TabIndex = 5
         lblRole.Text = "Role"
+        lblRole.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblUsername
         ' 
-        lblUsername.AutoSize = True
-        lblUsername.Location = New Point(82, 274)
+        lblUsername.AutoSize = False
+        lblUsername.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
+        lblUsername.ForeColor = Color.FromArgb(63, 111, 105)
+        lblUsername.Location = New Point(40, 171)
         lblUsername.Name = "lblUsername"
-        lblUsername.Size = New Size(91, 25)
-        lblUsername.TabIndex = 3
+        lblUsername.Size = New Size(320, 18)
+        lblUsername.TabIndex = 6
         lblUsername.Text = "Username"
+        lblUsername.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblPassword
         ' 
-        lblPassword.AutoSize = True
-        lblPassword.Location = New Point(82, 342)
+        lblPassword.AutoSize = False
+        lblPassword.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
+        lblPassword.ForeColor = Color.FromArgb(63, 111, 105)
+        lblPassword.Location = New Point(40, 243)
         lblPassword.Name = "lblPassword"
-        lblPassword.Size = New Size(87, 25)
-        lblPassword.TabIndex = 4
+        lblPassword.Size = New Size(320, 18)
+        lblPassword.TabIndex = 7
         lblPassword.Text = "Password"
+        lblPassword.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblMessage
         ' 
-        lblMessage.AutoSize = True
-        lblMessage.Location = New Point(428, 486)
+        lblMessage.AutoSize = False
+        lblMessage.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
+        lblMessage.ForeColor = Color.FromArgb(190, 18, 60)
+        lblMessage.Location = New Point(40, 414)
         lblMessage.Name = "lblMessage"
-        lblMessage.Size = New Size(63, 25)
-        lblMessage.TabIndex = 5
+        lblMessage.Size = New Size(320, 22)
+        lblMessage.TabIndex = 8
         lblMessage.Text = ""
+        lblMessage.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' Panel1
         ' 
-        Panel1.Location = New Point(12, 12)
+        Panel1.Location = New Point(0, 0)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(973, 27)
-        Panel1.TabIndex = 6
+        Panel1.Size = New Size(0, 0)
+        Panel1.TabIndex = 12
+        Panel1.Visible = False
         ' 
         ' Panel2
         ' 
-        Panel2.Location = New Point(12, 523)
+        Panel2.Location = New Point(0, 0)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(973, 26)
-        Panel2.TabIndex = 7
+        Panel2.Size = New Size(0, 0)
+        Panel2.TabIndex = 13
+        Panel2.Visible = False
         ' 
         ' cboRole
         ' 
+        cboRole.DropDownStyle = ComboBoxStyle.DropDownList
+        cboRole.Font = New Font("Segoe UI", 11.0!, FontStyle.Regular, GraphicsUnit.Point)
         cboRole.FormattingEnabled = True
         cboRole.Items.AddRange(New Object() {"Pharmacist"})
-        cboRole.Location = New Point(82, 232)
+        cboRole.Location = New Point(40, 119)
         cboRole.Name = "cboRole"
-        cboRole.Size = New Size(182, 33)
-        cboRole.TabIndex = 8
+        cboRole.Size = New Size(320, 35)
+        cboRole.TabIndex = 0
         ' 
         ' txtUsername
         ' 
-        txtUsername.Location = New Point(82, 308)
+        txtUsername.BorderStyle = BorderStyle.FixedSingle
+        txtUsername.Font = New Font("Segoe UI", 11.0!, FontStyle.Regular, GraphicsUnit.Point)
+        txtUsername.Location = New Point(40, 191)
         txtUsername.Name = "txtUsername"
-        txtUsername.Size = New Size(150, 31)
-        txtUsername.TabIndex = 9
+        txtUsername.Size = New Size(320, 27)
+        txtUsername.TabIndex = 1
         ' 
         ' txtPassword
         ' 
-        txtPassword.Location = New Point(82, 370)
+        txtPassword.BorderStyle = BorderStyle.FixedSingle
+        txtPassword.Font = New Font("Segoe UI", 11.0!, FontStyle.Regular, GraphicsUnit.Point)
+        txtPassword.Location = New Point(40, 263)
         txtPassword.Name = "txtPassword"
-        txtPassword.Size = New Size(150, 31)
-        txtPassword.TabIndex = 10
+        txtPassword.Size = New Size(320, 27)
+        txtPassword.TabIndex = 2
         ' 
         ' chkShowPassword
         ' 
         chkShowPassword.AutoSize = True
-        chkShowPassword.Location = New Point(82, 407)
+        chkShowPassword.Font = New Font("Segoe UI", 9.0!, FontStyle.Regular, GraphicsUnit.Point)
+        chkShowPassword.Location = New Point(40, 306)
         chkShowPassword.Name = "chkShowPassword"
-        chkShowPassword.Size = New Size(162, 29)
-        chkShowPassword.TabIndex = 11
+        chkShowPassword.Size = New Size(127, 19)
+        chkShowPassword.TabIndex = 3
         chkShowPassword.Text = "Show Password"
         chkShowPassword.UseVisualStyleBackColor = True
         ' 
         ' btnLogin
         ' 
-        btnLogin.Location = New Point(408, 438)
+        btnLogin.BackColor = Color.FromArgb(15, 118, 110)
+        btnLogin.Cursor = Cursors.Hand
+        btnLogin.FlatAppearance.BorderSize = 0
+        btnLogin.FlatAppearance.MouseOverBackColor = Color.FromArgb(11, 95, 88)
+        btnLogin.FlatStyle = FlatStyle.Flat
+        btnLogin.Font = New Font("Segoe UI", 11.0!, FontStyle.Bold, GraphicsUnit.Point)
+        btnLogin.ForeColor = Color.White
+        btnLogin.Location = New Point(40, 341)
         btnLogin.Name = "btnLogin"
-        btnLogin.Size = New Size(112, 34)
-        btnLogin.TabIndex = 12
+        btnLogin.Size = New Size(320, 44)
+        btnLogin.TabIndex = 4
         btnLogin.Text = "Log in"
-        btnLogin.UseVisualStyleBackColor = True
+        btnLogin.UseVisualStyleBackColor = False
+        '
+        ' pnlBrand
+        '
+        pnlBrand.BackColor = Color.FromArgb(11, 79, 74)
+        pnlBrand.Controls.Add(lblBrandTagline)
+        pnlBrand.Controls.Add(lblBrandTitle)
+        pnlBrand.Dock = DockStyle.Left
+        pnlBrand.Location = New Point(0, 0)
+        pnlBrand.Name = "pnlBrand"
+        pnlBrand.Size = New Size(360, 560)
+        pnlBrand.TabIndex = 14
+        '
+        ' pnlCard
+        '
+        pnlCard.BackColor = Color.White
+        pnlCard.Controls.Add(LblHeading)
+        pnlCard.Controls.Add(lblInstruction)
+        pnlCard.Controls.Add(lblRole)
+        pnlCard.Controls.Add(cboRole)
+        pnlCard.Controls.Add(lblUsername)
+        pnlCard.Controls.Add(txtUsername)
+        pnlCard.Controls.Add(lblPassword)
+        pnlCard.Controls.Add(txtPassword)
+        pnlCard.Controls.Add(chkShowPassword)
+        pnlCard.Controls.Add(btnLogin)
+        pnlCard.Controls.Add(lblMessage)
+        pnlCard.Location = New Point(430, 60)
+        pnlCard.Name = "pnlCard"
+        pnlCard.Size = New Size(400, 440)
+        pnlCard.TabIndex = 15
+        '
+        ' lblBrandTitle
+        '
+        lblBrandTitle.AutoSize = False
+        lblBrandTitle.Font = New Font("Segoe UI", 28.0!, FontStyle.Bold, GraphicsUnit.Point)
+        lblBrandTitle.ForeColor = Color.White
+        lblBrandTitle.Location = New Point(20, 230)
+        lblBrandTitle.Name = "lblBrandTitle"
+        lblBrandTitle.Size = New Size(320, 50)
+        lblBrandTitle.TabIndex = 0
+        lblBrandTitle.Text = "PharmaCare"
+        lblBrandTitle.TextAlign = ContentAlignment.MiddleCenter
+        '
+        ' lblBrandTagline
+        '
+        lblBrandTagline.AutoSize = False
+        lblBrandTagline.Font = New Font("Segoe UI", 11.0!, FontStyle.Regular, GraphicsUnit.Point)
+        lblBrandTagline.ForeColor = Color.FromArgb(183, 228, 220)
+        lblBrandTagline.Location = New Point(20, 284)
+        lblBrandTagline.Name = "lblBrandTagline"
+        lblBrandTagline.Size = New Size(320, 26)
+        lblBrandTagline.TabIndex = 1
+        lblBrandTagline.Text = "Stock, Expiry, Sales, Receipts"
+        lblBrandTagline.TextAlign = ContentAlignment.MiddleCenter
+        pnlBrand.ResumeLayout(False)
+        pnlCard.ResumeLayout(False)
         ' 
         ' frmLogin
         ' 
-        AutoScaleDimensions = New SizeF(10.0F, 25.0F)
+        AcceptButton = btnLogin
+        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(973, 561)
-        Controls.Add(btnLogin)
-        Controls.Add(chkShowPassword)
-        Controls.Add(txtPassword)
-        Controls.Add(txtUsername)
-        Controls.Add(cboRole)
-        Controls.Add(Panel2)
+        BackColor = Color.FromArgb(240, 253, 250)
+        ClientSize = New Size(900, 560)
         Controls.Add(Panel1)
-        Controls.Add(lblMessage)
-        Controls.Add(lblPassword)
-        Controls.Add(lblUsername)
-        Controls.Add(lblRole)
-        Controls.Add(lblInstruction)
-        Controls.Add(LblHeading)
+        Controls.Add(Panel2)
+        Controls.Add(pnlCard)
+        Controls.Add(pnlBrand)
+        Font = New Font("Segoe UI", 10.0!, FontStyle.Regular, GraphicsUnit.Point)
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        MaximizeBox = False
         Name = "frmLogin"
+        StartPosition = FormStartPosition.CenterScreen
         Text = "frmLogin"
         ResumeLayout(False)
-        PerformLayout()
     End Sub
 
     Friend WithEvents LblHeading As Label
@@ -179,6 +271,10 @@ Partial Class frmLogin
     Friend WithEvents lblMessage As Label
     Friend WithEvents Panel1 As Panel
     Friend WithEvents Panel2 As Panel
+    Friend WithEvents pnlBrand As Panel
+    Friend WithEvents pnlCard As Panel
+    Friend WithEvents lblBrandTitle As Label
+    Friend WithEvents lblBrandTagline As Label
     Friend WithEvents cboRole As ComboBox
     Friend WithEvents txtUsername As TextBox
     Friend WithEvents txtPassword As TextBox
